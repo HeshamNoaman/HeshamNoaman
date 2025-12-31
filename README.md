@@ -44,11 +44,14 @@ I am a passionate **Full Stack Web Developer** with over **3 years of experience
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-tawny-two-47.vercel.app/api?username=HeshamNoaman&rank_icon=percentile&show_icons=true&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com?user=HeshamNoaman&theme=radical)
-![Top Languages](https://github-readme-stats-tawny-two-47.vercel.app/api/top-langs/?username=HeshamNoaman&layout=compact&theme=radical)
-
----
+<div align="center">
+  <div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github-readme-stats-tawny-two-47.vercel.app/api?username=HeshamNoaman&rank_icon=percentile&show_icons=true&theme=radical" alt="Hesham's Stats" height="150" />
+    <img src="https://github-readme-stats-tawny-two-47.vercel.app/api/top-langs/?username=HeshamNoaman&layout=compact&theme=radical" alt="Top Languages" height="150" />
+  </div>
+  <br>
+  <img src="https://streak-stats.demolab.com?user=HeshamNoaman&theme=radical" alt="Streak Stats" />
+</div>
 
 ---
 
