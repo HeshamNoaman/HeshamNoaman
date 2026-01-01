@@ -69,7 +69,7 @@ I am a passionate **Full Stack Web Developer** with over **3 years of experience
 ### 📬 Connect with Me
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hesham-mohammed-68aa832b9/" target="_blank">
+  <a href="https://www.linkedin.com/in/heshamnoaman/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:heshammohammed890@gmail.com">
