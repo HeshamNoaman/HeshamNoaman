@@ -3,11 +3,11 @@
   <h1>Hi there, I'm <a href="https://hesham-noaman-portfolio.vercel.app" target="_blank">Hesham Noaman</a>! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
   <h3>Full Stack Web Developer | Frontend & Backend Specialist</h3>
   
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Frontend+Specialist;Backend+Engineer;Open+Source+Enthusiast" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Frontend+Specialist;Backend+Engineer;Open+Source+Enthusiast" alt="Typing SVG" /></a>
   
   <p align="center">
-    <a href="https://github.com/HeshamNoaman/HeshamNoaman/blob/main/PROFILE_README.md">
-      <img src="https://visitor-badge.laobi.icu/badge?page_id=HeshamNoaman.HeshamNoaman&left_color=gray&right_color=7c3aed" alt="Visitor Count" />
+    <a href="https://github.com/HeshamNoaman/HeshamNoaman">
+      <img src="https://komarev.com/ghpvc/?username=HeshamNoaman&label=Profile+Views&color=7c3aed&style=flat" alt="Visitor Count" />
     </a>
   </p>
 </div>
@@ -45,10 +45,10 @@ I am a passionate **Full Stack Web Developer** with over **3 years of experience
 ### 📊 GitHub Stats
 
 <div align="center">
-  <div style="display: flex; justify-content: center; gap: 10px;">
-    <img src="https://github-readme-stats-tawny-two-47.vercel.app/api?username=HeshamNoaman&rank_icon=percentile&show_icons=true&theme=radical" alt="Hesham's Stats" height="150" />
-    <img src="https://github-readme-stats-tawny-two-47.vercel.app/api/top-langs/?username=HeshamNoaman&layout=compact&theme=radical" alt="Top Languages" height="150" />
-  </div>
+  <p align="center">
+    <img src="https://github-stats-extended.vercel.app/api?username=HeshamNoaman&rank_icon=percentile&show_icons=true&theme=radical" alt="Hesham's Stats" height="165" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HeshamNoaman&layout=compact&theme=radical" alt="Top Languages" height="165" />
+  </p>
   <br>
   <img src="https://streak-stats.demolab.com?user=HeshamNoaman&theme=radical" alt="Streak Stats" />
 </div>
@@ -60,9 +60,9 @@ I am a passionate **Full Stack Web Developer** with over **3 years of experience
 | Project                                                          | Description                                                                     | Tech Stack                    |
 | :--------------------------------------------------------------- | :------------------------------------------------------------------------------ | :---------------------------- |
 | **[Rakhys](https://rakhys.com/)**                                | 🛍️ A smart shopping app comparing prices for electronics with AI-powered tools. | `Next.js` `AI` `Web Scraping` |
-| **[Yemen Awn](https://yemenawn.org/)**                           | 🤝 Humanitarian aid platform with a CMS for managing sponsors and projects.     | `CMS` `PHP` `Bootsrap 5`      |
+| **[Yemen Awn](https://yemenawn.org/)**                           | 🤝 Humanitarian aid platform with a CMS for managing sponsors and projects.     | `CMS` `PHP` `Bootstrap 5`      |
 | **Al-Karmoshy POS**                                              | 🧾 Comprehensive Point of Sale system for restaurant management.                | `Laravel` `Vue.js` `Vuetify`  |
-| **[Hekayti](https://github.com/HeshamNoaman/hekayti_dashboard)** | 📚 Interactive Arabic learning app for children featuring AI story generation.  | `AI` `Laravel` `Bootsrap 5`   |
+| **[Hekayti](https://github.com/HeshamNoaman/hekayti_dashboard)** | 📚 Interactive Arabic learning app for children featuring AI story generation.  | `AI` `Laravel` `Bootstrap 5`   |
 
 ---
 
